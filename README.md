@@ -1,4 +1,4 @@
-# 🚧 Automated Traffic Accident Detection and Alert System
+Automated Smart Accident Detection and Rescue Program
 
 This project is an AI-powered system for detecting road accidents in real-time and classifying their severity using the YOLOv8 deep learning model. It also integrates risk scoring, insurance policy recommendations, and alert mechanisms (email/SMS), all within a secure web application built using Flask and MongoDB.
 
@@ -116,6 +116,4 @@ accident-detection/
 
 🔗 Integration with police/emergency services API
 
-👩‍💻 Author
-JerishRaj – GitHub
-Feel free to contribute, raise issues, or suggest improvements!
+
